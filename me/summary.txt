@@ -1,0 +1,29 @@
+
+Summary of Resume - Chukwunonso Ikemba
+
+- Education:
+  - BSc in Computer Science from the University of Bolton (First-Class Honours, 2025)
+  - Relevant modules: Machine Learning, Deep Learning, NLP, Software Engineering
+
+- Work Experience:
+  1. AI Engineer at Translaited LTD (Nov 2024 – Present)
+     - Developed LLM-powered interface for medical term simplification, saving £120k+ annually.
+     - Implemented infrastructure with Terraform, Docker, Kubernetes.
+     - Collaborated with clinicians to integrate AI chatbot, improving subscription renewals.
+
+  2. AI Engineer / Tech Lead at AI Movement (Aug 2021 – Apr 2024)
+     - Delivered AI-powered health solutions for 100,000+ users.
+     - Built disease-diagnosis AI models (96% accuracy), reducing GP visits and diagnostic time by 60%.
+     - Designed appointment priority algorithm reducing wait times from 5 to 2 days.
+
+- Personal Projects:
+  - Leafy: Plant disease detection using PyTorch (94% accuracy).
+  - NerV: Fine-tuned transformer-based AI mental health assistant.
+  - Bryan: Brain tumor detection in MRI using TensorFlow.
+
+- Skills:
+  - Languages/Frameworks: Python, JavaScript, React, React Native
+  - Tools: Docker, Kubernetes, AWS, Terraform, CI/CD
+  - Expertise: Deep Learning, NLP, LLM fine-tuning, Model Deployment
+
+- Interests: AI research, healthcare technology, hiking, fitness, anime
